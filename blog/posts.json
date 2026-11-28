@@ -176,5 +176,17 @@
   "date": "2026-11-03T12:00:54+00:00",
   "reply": false,
   "images": []
+ },
+ {
+  "id": 24,
+  "text_html": "<tg-emoji emoji-id=\"5211191112814866162\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC87.png')\"><b>⬇️</b></i></tg-emoji><b> Мы на связи и продолжаем работать&#33;</b> <br><br>Друзья, небольшое напоминание о том, что <a href=\"https://t.me/DownGrabBot\" target=\"_blank\">@DownGrabBot</a> продолжает стабильно работать и помогать вам скачивать любимые видео, музыку и другой контент с различных платформ.<br><br>Мы продолжаем следить за работоспособностью сервиса, исправлять возникающие проблемы и постепенно улучшать его возможности.<br><br>Даже если новостей какое-то время нет, это не значит, что работа остановилась. Проект живёт, развивается и остаётся доступным для вас. <b><tg-emoji emoji-id=\"5210910114579525761\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9297.png')\"><b>💗</b></i></tg-emoji></b><br><br>Спасибо каждому, кто пользуется ботом и остаётся с нами&#33;<br><br><tg-emoji emoji-id=\"5210687983165942861\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA496.png')\"><b>🤖</b></i></tg-emoji> = <a href=\"https://t.me/DownGrabBot\" target=\"_blank\">@DownGrabBot</a>",
+  "videos": 0,
+  "service": false,
+  "unsupported": true,
+  "date": "2026-11-28T07:04:03+00:00",
+  "reply": false,
+  "images": [
+   "24_1.jpg"
+  ]
  }
 ]
