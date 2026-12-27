@@ -234,5 +234,15 @@
   "images": [
    "28_1.jpg"
   ]
+ },
+ {
+  "id": 29,
+  "text_html": "Channel photo updated",
+  "videos": 0,
+  "service": true,
+  "unsupported": false,
+  "date": "2026-12-27T20:21:28+00:00",
+  "reply": false,
+  "images": []
  }
 ]
