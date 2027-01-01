@@ -244,5 +244,29 @@
   "date": "2026-12-27T20:21:28+00:00",
   "reply": false,
   "images": []
+ },
+ {
+  "id": 30,
+  "text_html": "<b><tg-emoji emoji-id=\"5307674787160567828\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E84.png')\"><b>🎄</b></i></tg-emoji></b><b> С наступающим Новым 2027 годом&#33;</b><br><br>Спасибо каждому, кто пользуется <a href=\"https://t.me/DownGrabBot\" target=\"_blank\">@DownGrabBot</a>, делится идеями, предлагает улучшения и помогает проекту развиваться&#33;<br><br>Пусть новый год принесёт вам больше счастливых моментов, интересных открытий, вдохновения и исполнения самых заветных желаний.<br><br>А мы продолжим радовать вас новыми возможностями, быстрыми загрузками и, конечно же, приключениями наших пушистых питомцев&#33; <tg-emoji emoji-id=\"5210687983165942861\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA496.png')\"><b>🤖</b></i></tg-emoji><br><br>Счастливого Нового года&#33;<br><br>С теплом, команда DownGrab <tg-emoji emoji-id=\"5244696367439325074\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29DA4.png')\"><b>❤️</b></i></tg-emoji><tg-emoji emoji-id=\"5231225035011696663\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F98BA.png')\"><b>😺</b></i></tg-emoji>",
+  "videos": 0,
+  "service": false,
+  "unsupported": true,
+  "date": "2026-12-31T20:41:12+00:00",
+  "reply": false,
+  "images": [
+   "30_1.jpg"
+  ]
+ },
+ {
+  "id": 31,
+  "text_html": "<tg-emoji emoji-id=\"5312273936925374292\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F98B8.png')\"><b>😸</b></i></tg-emoji><b> Больше заботы, меньше лишних сообщений&#33;</b><br><br>В <a href=\"https://t.me/DownGrabBot\" target=\"_blank\">@DownGrabBot</a> появилось новое обновление <u>Clean Chat</u>&#33;<br><br>Теперь вы можете настроить автоматическое удаление сообщений вашего питомца, сохраняя чат чистым и удобным.<br><br><tg-emoji emoji-id=\"5312473876242938098\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA7B9.png')\"><b>🧹</b></i></tg-emoji><b> Что нового?</b><br><br>• Автоочистка сообщений питомца через 5, 15 или 60 минут.<br>• Режим очистки сразу после взаимодействия.<br>• Защита незавершённых мини-игр от автоматического удаления.<br>• Новая команда /clean для очистки недавних служебных сообщений.<br><br><blockquote>Все скачанные видео, аудио и файлы останутся на своих местах&#33;</blockquote><br>Автоматическая очистка по умолчанию отключена и активируется только по вашему желанию.<br><br>Спасибо за ваши предложения&#33; Именно благодаря вам DownGrabBot становится удобнее с каждым обновлением. <tg-emoji emoji-id=\"5213156562863960298\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA49D.png')\"><b>🤝</b></i></tg-emoji><br><br>Пользуйтесь&#33; - <a href=\"https://t.me/DownGrabBot\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">DOWNGRAB</a>",
+  "videos": 0,
+  "service": false,
+  "unsupported": true,
+  "date": "2027-01-01T02:07:04+00:00",
+  "reply": false,
+  "images": [
+   "31_1.jpg"
+  ]
  }
 ]
